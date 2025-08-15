@@ -8,6 +8,8 @@ A Model Context Protocol (MCP) server that allows AI assistants like Claude to r
 [![TypeScript](https://img.shields.io/badge/Made%20with-TypeScript-007ACC.svg)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/bart6114/my-bear-mcp-server)](https://archestra.ai/mcp-catalog/bart6114__my-bear-mcp-server)
+
 ## Quick Start
 
 ### Option 1: Install from GitHub (Recommended)
